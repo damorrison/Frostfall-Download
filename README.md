@@ -3,6 +3,8 @@
 A Christmas adventure for one or two players: a snowbound village, six wild regions, three dungeons
 and one very long night.
 
+![Frostfall Village, with its fountain, tree and snowman](pictures/village.jpg)
+
 | Your computer | Download |
 |---|---|
 | **Windows** | [Frostfall.exe](https://github.com/damorrison/Frostfall-Download/releases/latest/download/Frostfall.exe) (192 MB) |
@@ -10,6 +12,18 @@ and one very long night.
 | With Godot 4.8 | [Frostfall.pck](https://github.com/damorrison/Frostfall-Download/releases/latest/download/Frostfall.pck) (92 MB) |
 
 You do not need a GitHub account. This page only holds the downloads.
+
+## Pictures
+
+| Candycane Vale | Gingerbread Hollow |
+|---|---|
+| ![A ranger among giant lollipops](pictures/candycane-vale.jpg) | ![A path between autumn trees to a gingerbread camp](pictures/gingerbread-hollow.jpg) |
+| **Aurora Tundra** | **Old Scorch, in the Sunken Bakehouse** |
+| ![A mage under the northern lights](pictures/aurora-tundra.jpg) | ![A knight fights a walking oven that breathes fire](pictures/old-scorch.jpg) |
+
+**The Long Night**
+
+![A mage's ice bursts round a tall, crowned shadow](pictures/long-night.jpg)
 
 ## Getting it and playing together
 
