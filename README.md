@@ -21,7 +21,8 @@ You do not need a GitHub account. This page only holds the downloads.
 children: choosing a hero, the keys, how to win a fight, where to go at each level, how to beat every
 boss, and a checklist to print and tick off. To keep a copy, open it and press the download button.
 
-The guide is written for the newest version of the game, so a few small things may differ in version 1.0.
+The newest version is **1.1**. If you already have 1.0, download the game again and replace the old one:
+both players need the same version, and your heroes are kept.
 
 ## Pictures
 
