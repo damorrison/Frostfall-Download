@@ -21,7 +21,7 @@ You do not need a GitHub account. This page only holds the downloads.
 children: choosing a hero, the keys, how to win a fight, where to go at each level, how to beat every
 boss, and a checklist to print and tick off. To keep a copy, open it and press the download button.
 
-The newest version is **1.1.1**, with taller woods and new kinds of tree. If you have an older one, download
+The newest version is **1.1.2**, with new fighting moves for every hero and smoother play. If you have an older one, download
 the game again and replace it:
 both players need the same version, and your heroes are kept.
 
