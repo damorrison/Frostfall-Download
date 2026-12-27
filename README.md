@@ -13,6 +13,16 @@ and one very long night.
 
 You do not need a GitHub account. This page only holds the downloads.
 
+## The player's guide
+
+[![The cover of the Frostfall player's guide](pictures/players-guide.jpg)](Frostfall-Players-Guide.pdf)
+
+**[Read the player's guide](Frostfall-Players-Guide.pdf)** (PDF, 16 pages, 7 MB). It is written for
+children: choosing a hero, the keys, how to win a fight, where to go at each level, how to beat every
+boss, and a checklist to print and tick off. To keep a copy, open it and press the download button.
+
+The guide is written for the newest version of the game, so a few small things may differ in version 1.0.
+
 ## Pictures
 
 | Candycane Vale | Gingerbread Hollow |
