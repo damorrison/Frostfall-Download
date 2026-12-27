@@ -7,9 +7,9 @@ and one very long night.
 
 | Your computer | Download |
 |---|---|
-| **Windows** | [Frostfall.exe](https://github.com/damorrison/Frostfall-Download/releases/latest/download/Frostfall.exe) (192 MB) |
-| **Mac** | [Frostfall-Mac.zip](https://github.com/damorrison/Frostfall-Download/releases/latest/download/Frostfall-Mac.zip) (144 MB) |
-| With Godot 4.8 | [Frostfall.pck](https://github.com/damorrison/Frostfall-Download/releases/latest/download/Frostfall.pck) (92 MB) |
+| **Windows** | [Frostfall.exe](https://github.com/damorrison/Frostfall-Download/releases/latest/download/Frostfall.exe) (193 MB) |
+| **Mac** | [Frostfall-Mac.zip](https://github.com/damorrison/Frostfall-Download/releases/latest/download/Frostfall-Mac.zip) (145 MB) |
+| With Godot 4.8 | [Frostfall.pck](https://github.com/damorrison/Frostfall-Download/releases/latest/download/Frostfall.pck) (94 MB) |
 
 You do not need a GitHub account. This page only holds the downloads.
 
@@ -21,7 +21,8 @@ You do not need a GitHub account. This page only holds the downloads.
 children: choosing a hero, the keys, how to win a fight, where to go at each level, how to beat every
 boss, and a checklist to print and tick off. To keep a copy, open it and press the download button.
 
-The newest version is **1.1**. If you already have 1.0, download the game again and replace the old one:
+The newest version is **1.1.1**, with taller woods and new kinds of tree. If you have an older one, download
+the game again and replace it:
 both players need the same version, and your heroes are kept.
 
 ## Pictures
