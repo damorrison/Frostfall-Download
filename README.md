@@ -21,7 +21,7 @@ You do not need a GitHub account. This page only holds the downloads.
 children: choosing a hero, the keys, how to win a fight, where to go at each level, how to beat every
 boss, and a checklist to print and tick off. To keep a copy, open it and press the download button.
 
-The newest version is **1.1.2**, with new fighting moves for every hero and smoother play. If you have an older one, download
+The newest version is **1.3.0.2**, with several heroes to choose from, treasure you roll for together, gear with levels, and a list of open games to join. If you have an older one, download
 the game again and replace it:
 both players need the same version, and your heroes are kept.
 
@@ -39,7 +39,7 @@ both players need the same version, and your heroes are kept.
 
 ## Getting it and playing together
 
-Two players, on Windows or Mac. Both need the **same version**: it is shown at the bottom of the
+Two players, on Windows or Mac. Both need the **same version**, all four numbers of it: it is shown at the bottom of the
 first screen.
 
 ### Windows
@@ -59,12 +59,13 @@ first screen.
 ### Playing together
 
 - Both on the **same home Wi-Fi**. School Wi-Fi often stops devices from reaching each other.
-- One presses **Host for two** and reads out the address in the corner. The other presses
-  **Join**, types it, and presses **Connect**.
+- One presses **Host for two**. The other presses **Join the other player** and picks the game from
+  the list. If it isn't there, type the address shown on the first screen and press **Connect**.
 - Two players to a game. A third is told that it is full.
 - **Play solo** needs no Wi-Fi at all.
 
-Your hero is saved on your own computer when you host or play solo.
+Your heroes are saved on your own computer, up to six of them. Take any one into a friend's game: what it
+earns there comes home with you.
 
 ### The other way: with Godot
 
